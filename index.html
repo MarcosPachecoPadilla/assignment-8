@@ -3,46 +3,107 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Personality Quiz</title>
+    <title>Basketball Personality Quiz</title>
     <link rel="icon" type="image/x-icon" href="/img/ideas.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
-    <link rel="stylesheet" href ="./css/style.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-    <h1 class="text-center mt-4">YOUR QUIZ TITLE HERE</h1>
+    <h1 class="text-center mt-4">What Kind of Basketball Player Are You?</h1>
+    <p class="text-center">Answer the questions and find out your basketball personality.</p>
     
     <!-- Start quiz element -->
     <div class="container d-flex justify-content-center" id="question-1">
-      <div class="card my-4 p-4 question-block" style="width: 75%;">
-        <h4 class="mb-3">YOUR QUIZ QUESTION HERE</h4>
+      <div class="card my-4 p-4 question-block" style="width: 75%;" data-question="q1">
+        <h4 class="mb-3">1. What sounds most fun during a game?</h4>
         <div class="row g-2">
           <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="A">ANSWER CHOICE A</button>
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="shooter">Hitting a big three</button>
           </div>
           <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="B">ANSWER CHOICE B</button>
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Throwing a great assist</button>
           </div>
           <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="C">ANSWER CHOICE C</button>
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="defender">Getting a big steal</button>
           </div>
           <div class="col-6">
-            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="D">ANSWER CHOICE D</button>
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="shooter">Taking the last shot</button>
           </div>
         </div>
       </div>
     </div>
-
-    
-    
     <!-- End quiz element -->
 
-    <!-- Add more quiz elements here -->
+    <!-- Start quiz element -->
+    <div class="container d-flex justify-content-center" id="question-2">
+      <div class="card my-4 p-4 question-block" style="width: 75%;" data-question="q2">
+        <h4 class="mb-3">2. What is your best quality on the court?</h4>
+        <div class="row g-2">
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="shooter">Confidence to score</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Court vision</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="defender">Toughness</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Decision making</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End quiz element -->
 
+    <!-- Start quiz element -->
+    <div class="container d-flex justify-content-center" id="question-3">
+      <div class="card my-4 p-4 question-block" style="width: 75%;" data-question="q3">
+        <h4 class="mb-3">3. What would your coach want from you the most?</h4>
+        <div class="row g-2">
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="shooter">Score when needed</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Control the game</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="defender">Guard the best player</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="defender">Bring energy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End quiz element -->
 
+    <!-- Start quiz element -->
+    <div class="container d-flex justify-content-center" id="question-4">
+      <div class="card my-4 p-4 question-block" style="width: 75%;" data-question="q4">
+        <h4 class="mb-3">4. What would make you happiest after a win?</h4>
+        <div class="row g-2">
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="shooter">Leading the team in points</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Helping everyone play better</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="defender">Making key stops</button>
+          </div>
+          <div class="col-6">
+            <button class="btn btn-outline-primary w-100 answer-btn" data-answer="playmaker">Having a lot of assists</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- End quiz element -->
 
     <div class="container d-flex justify-content-center">
       <button id="show-result" class="btn btn-success my-4">Show Results</button>
     </div>    
+
     <!-- Output the result here -->
     <div class="container d-flex justify-content-center">
       <div id="result-container" class="card p-4 mb-4" style="width: 75%; display: none;">
@@ -51,7 +112,6 @@
       </div>
     </div>
     
-    <!-- Connect to your script file here -->
-     <script src = "./js/script.js"></script>
+    <script src="./js/script.js"></script>
 </body>
 </html>
